@@ -563,24 +563,40 @@
     "network": "visa",
     "pointValueCAD": 0.014,
     "currency": "Avion points",
-    "ratesAsOf": "2026-01-15",
-    "sourceUrl": "https://www.rbcroyalbank.com/credit-cards/",
-    "verify": true,
+    "ratesAsOf": "2026-11-29",
+    "sourceUrl": "https://www.rbcroyalbank.com/credit-cards/rewards/rbc-ion-plus-visa.html",
+    "verify": false,
     "rewards": [
       {
         "category": "groceries",
-        "multiplier": 3,
-        "capMonthly": 500
+        "multiplier": 3
       },
       {
         "category": "gas",
+        "multiplier": 3
+      },
+      {
+        "category": "dining",
+        "multiplier": 3
+      },
+      {
+        "category": "streaming",
+        "multiplier": 3
+      },
+      {
+        "category": "transportation",
         "multiplier": 3,
-        "capMonthly": 500
+        "excludedMerchantIds": ["greyhound", "megabus", "parkwhiz", "spothero", "via_rail"]
+      },
+      {
+        "category": "transportation",
+        "multiplier": 3,
+        "merchantIds": ["uber", "lyft", "ola", "ttc", "presto", "go_transit", "mta", "clipper", "sector_transport"]
       },
       {
         "category": "streaming",
         "multiplier": 3,
-        "capMonthly": 500
+        "merchantIds": ["steam", "xbox", "playstation", "nintendo", "ea", "epic_games"]
       },
       {
         "category": "other",
