@@ -2,11 +2,10 @@ import type { CardNetwork, CardProduct } from "@onecard/shared-types";
 
 /** Merchant payment restrictions — sourced from issuer / retailer acceptance policies. */
 export const MERCHANT_ACCEPTED_NETWORKS: Record<string, CardNetwork[]> = {
-  // Loblaws banners — no Amex (promotes PC Financial Mastercard)
+  // Loblaw banners do not accept Amex. Food Basics is a Metro banner and does.
   loblaws: ["visa", "mastercard"],
   no_frills: ["visa", "mastercard"],
   superstore: ["visa", "mastercard"],
-  food_basics: ["visa", "mastercard"],
   // Costco in-store — Mastercard only
   costco: ["mastercard"],
   costco_wholesale: ["mastercard"],
