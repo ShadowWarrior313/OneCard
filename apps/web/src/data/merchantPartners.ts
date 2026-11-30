@@ -8,12 +8,12 @@ export const SCENE_GROCERY_MERCHANTS = [
   "safeway",
 ] as const;
 
-/** Loblaw-affiliated banners — PC Optimum elevated earn + no Amex acceptance */
+/** Loblaw banners that earn PC Optimum grocery rates.
+ *  Food Basics is a Metro banner (Moi Rewards), not a PC Optimum partner. */
 export const PC_GROCERY_MERCHANTS = [
   "loblaws",
   "no_frills",
   "superstore",
-  "food_basics",
   "walmart_grocery",
 ] as const;
 
@@ -23,12 +23,12 @@ export const PC_PARTNER_MERCHANTS = [
   "esso",
 ] as const;
 
-/** Grocery merchants where Amex Cobalt 5x does NOT apply or card isn't accepted */
+/** Grocery merchants where Amex Cobalt 5× does not apply, or the card is not accepted.
+ *  Food Basics accepts Amex and codes as a supermarket, so it stays on the 5× rate. */
 export const AMEX_GROCERY_EXCLUSIONS = [
   "loblaws",
   "no_frills",
   "superstore",
-  "food_basics",
   "costco",
   "costco_wholesale",
   "save_on_foods",

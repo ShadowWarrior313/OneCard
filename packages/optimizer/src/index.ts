@@ -59,6 +59,7 @@ const DOMAIN_RULES: Array<{
   { match: "walmart", category: "groceries", mcc: "5411", merchantId: "walmart_grocery", merchantName: "Walmart" },
   { match: "instacart", category: "groceries", mcc: "5411", merchantId: "instacart", merchantName: "Instacart" },
   { match: "metro.ca", category: "groceries", mcc: "5411", merchantId: "metro", merchantName: "Metro" },
+  { match: "foodbasics", category: "groceries", mcc: "5411", merchantId: "food_basics", merchantName: "Food Basics" },
   { match: "sobeys", category: "groceries", mcc: "5411", merchantId: "sobeys", merchantName: "Sobeys" },
   { match: "freshco", category: "groceries", mcc: "5411", merchantId: "freshco", merchantName: "FreshCo" },
   { match: "farm-boy", category: "groceries", mcc: "5411", merchantId: "farm_boy", merchantName: "Farm Boy" },
