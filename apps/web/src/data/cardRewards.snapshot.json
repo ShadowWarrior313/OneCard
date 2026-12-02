@@ -2507,16 +2507,36 @@
     "id": "triangle_mastercard",
     "issuer": "Canadian Tire Bank",
     "name": "Triangle Mastercard",
+    "annualFee": 0,
     "network": "mastercard",
     "pointValueCAD": 0.01,
-    "currency": "issuer rewards",
-    "ratesAsOf": "2026-05-30",
-    "sourceUrl": "https://triangle.canadiantire.ca/en/credit-cards.html",
-    "verify": true,
+    "currency": "CT Money",
+    "ratesAsOf": "2026-12-02",
+    "sourceUrl": "https://triangle.canadiantire.ca/mastercard",
+    "verify": false,
     "rewards": [
       {
         "category": "other",
-        "multiplier": 1
+        "multiplier": 0.5
+      },
+      {
+        "category": "groceries",
+        "multiplier": 1.5,
+        "capAnnual": 12000,
+        "excludedMerchantIds": [
+          "walmart_grocery",
+          "costco",
+          "costco_wholesale"
+        ]
+      },
+      {
+        "category": "other",
+        "multiplier": 4,
+        "merchantIds": [
+          "canadian_tire",
+          "sport_chek",
+          "atmosphere"
+        ]
       }
     ]
   },
@@ -2524,16 +2544,36 @@
     "id": "triangle_world_elite",
     "issuer": "Canadian Tire Bank",
     "name": "Triangle World Elite Mastercard",
+    "annualFee": 0,
     "network": "mastercard",
     "pointValueCAD": 0.01,
-    "currency": "issuer rewards",
-    "ratesAsOf": "2026-05-30",
-    "sourceUrl": "https://triangle.canadiantire.ca/en/credit-cards.html",
-    "verify": true,
+    "currency": "CT Money",
+    "ratesAsOf": "2026-12-02",
+    "sourceUrl": "https://www.ctfs.com/content/ctfs3/en/triangle-world-elite-mastercard.html",
+    "verify": false,
     "rewards": [
       {
         "category": "other",
         "multiplier": 1
+      },
+      {
+        "category": "groceries",
+        "multiplier": 3,
+        "capAnnual": 12000,
+        "excludedMerchantIds": [
+          "walmart_grocery",
+          "costco",
+          "costco_wholesale"
+        ]
+      },
+      {
+        "category": "other",
+        "multiplier": 4,
+        "merchantIds": [
+          "canadian_tire",
+          "sport_chek",
+          "atmosphere"
+        ]
       }
     ]
   },
