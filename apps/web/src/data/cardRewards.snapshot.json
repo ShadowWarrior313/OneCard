@@ -733,24 +733,24 @@
     "network": "visa",
     "pointValueCAD": 0.01,
     "currency": "cashback %",
-    "ratesAsOf": "2026-01-15",
-    "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/credit-cards",
+    "ratesAsOf": "2026-12-03",
+    "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/credit-cards/cash-back/cash-back-visa-infinite-card",
     "verify": true,
     "rewards": [
       {
         "category": "gas",
         "multiplier": 3,
-        "capMonthly": 150
+        "capAnnual": 15000
       },
       {
         "category": "groceries",
         "multiplier": 3,
-        "capMonthly": 150
+        "capAnnual": 15000
       },
       {
         "category": "recurring_bills",
         "multiplier": 3,
-        "capMonthly": 150
+        "capAnnual": 15000
       },
       {
         "category": "other",
