@@ -85,6 +85,8 @@ const DOMAIN_RULES: Array<{
   { match: "burgerking", category: "dining", mcc: "5814", merchantId: "burger_king", merchantName: "Burger King" },
   { match: "wendys", category: "dining", mcc: "5814", merchantId: "wendys", merchantName: "Wendy's" },
   { match: "kfc", category: "dining", mcc: "5814", merchantId: "kfc", merchantName: "KFC" },
+  // Before any "bell" telecom match: tacobell.ca contains "bell.ca".
+  { match: "tacobell", category: "dining", mcc: "5814", merchantId: "taco_bell", merchantName: "Taco Bell" },
   { match: "popeyes", category: "dining", mcc: "5814", merchantId: "popeyes", merchantName: "Popeyes" },
   { match: "chickfila", category: "dining", mcc: "5814", merchantId: "chick_fil_a", merchantName: "Chick-fil-A" },
   { match: "dairyqueen", category: "dining", mcc: "5814", merchantId: "dairy_queen", merchantName: "Dairy Queen" },
@@ -154,6 +156,8 @@ const DOMAIN_RULES: Array<{
   { match: "priceline", category: "travel", mcc: "4722", merchantId: "priceline", merchantName: "Priceline" },
   { match: "skyscanner", category: "travel", mcc: "4722", merchantId: "skyscanner", merchantName: "Skyscanner" },
   { match: "marriott", category: "travel", mcc: "7011", merchantId: "marriott", merchantName: "Marriott" },
+  // Before any "bell" telecom match: bellagio.com contains "bell".
+  { match: "bellagio", category: "travel", mcc: "7011", merchantId: "bellagio", merchantName: "Bellagio" },
   { match: "hilton", category: "travel", mcc: "7011", merchantId: "hilton", merchantName: "Hilton" },
   { match: "hyatt", category: "travel", mcc: "7011", merchantId: "hyatt", merchantName: "Hyatt" },
   { match: "ihg", category: "travel", mcc: "7011", merchantId: "ihg", merchantName: "IHG Hotels" },
@@ -193,7 +197,8 @@ const DOMAIN_RULES: Array<{
 
   // ── Recurring Bills ──────────────────────────────────────────────────────
   { match: "rogers", category: "recurring_bills", mcc: "4814", merchantId: "rogers", merchantName: "Rogers" },
-  { match: "bell", category: "recurring_bills", mcc: "4814", merchantId: "bell", merchantName: "Bell" },
+  // Hostname substring, not the letters "bell" — those also appear in tacobell.ca and bellagio.com.
+  { match: "bell.ca", category: "recurring_bills", mcc: "4814", merchantId: "bell", merchantName: "Bell" },
   { match: "telus", category: "recurring_bills", mcc: "4814", merchantId: "telus", merchantName: "Telus" },
   { match: "shaw", category: "recurring_bills", mcc: "4814", merchantId: "shaw", merchantName: "Shaw" },
   { match: "videotron", category: "recurring_bills", mcc: "4814", merchantId: "videotron", merchantName: "Vidéotron" },
