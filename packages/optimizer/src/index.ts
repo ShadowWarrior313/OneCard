@@ -393,13 +393,34 @@ const DEFAULT_MERCHANT: DomainCategory = {
   merchantName: "this merchant",
 };
 
+/**
+ * Consumer hostnames that contain "hydro" but are not electric utilities.
+ * A plain substring match classifies these checkouts as recurring bills.
+ */
+const HYDRO_CONSUMER_BRANDS = ["hydroflask", "hydrow", "hydrojug", "hydrofarm", "hydrobuilder"];
+
 function normalizeHost(hostname: string): string {
   return hostname.toLowerCase().replace(/^www\./, "");
 }
 
+function hasHostnameLabel(host: string, label: string): boolean {
+  return host.split(".").includes(label);
+}
+
+function domainRuleMatches(host: string, match: string): boolean {
+  // "esso" is a suffix of nespresso.com. Only the Esso label is a gas station.
+  if (match === "esso") return hasHostnameLabel(host, "esso");
+  // "hydro" is how BC Hydro, Hydro-Québec, Hydro One, and municipal hydros are spelled.
+  // It is also the start of Hydro Flask, Hydrow, and other retailers.
+  if (match === "hydro" && HYDRO_CONSUMER_BRANDS.some((brand) => host.includes(brand))) {
+    return false;
+  }
+  return host.includes(match);
+}
+
 export function categoryForDomain(hostname: string): DomainCategory {
   const host = normalizeHost(hostname);
-  const rule = DOMAIN_RULES.find((entry) => host.includes(entry.match));
+  const rule = DOMAIN_RULES.find((entry) => domainRuleMatches(host, entry.match));
   return rule ?? DEFAULT_MERCHANT;
 }
 
