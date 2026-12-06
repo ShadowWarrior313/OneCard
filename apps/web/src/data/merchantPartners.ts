@@ -31,7 +31,6 @@ export const AMEX_GROCERY_EXCLUSIONS = [
   "food_basics",
   "costco",
   "costco_wholesale",
-  "save_on_foods",
   "walmart_grocery",
 ] as const;
 

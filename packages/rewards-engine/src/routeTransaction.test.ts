@@ -164,6 +164,28 @@ describe("routeTransaction", () => {
     expect(decision.multiplier).toBe(2);
   });
 
+  it("keeps Amex at Save-On-Foods and pays Cobalt's grocery rate", () => {
+    const decision = routeTransaction(
+      ctx({
+        transaction: {
+          amount: 80,
+          merchantName: "Save-On-Foods",
+          mcc: "5411",
+          merchantId: "save_on_foods",
+          category: "groceries",
+        },
+        portfolio: {
+          cards: [AMEX_COBALT, CIBC_DIVIDEND],
+          usage: [],
+          preferences: { preferCashback: false },
+        },
+      }),
+    );
+    expect(decision.selectedCardId).toBe("amex_cobalt");
+    expect(decision.multiplier).toBe(5);
+    expect(decision.estimatedRewardValueCents).toBe(800);
+  });
+
   it("excludes Amex at Loblaws and picks PC Financial", () => {
     const decision = routeTransaction(
       ctx({
