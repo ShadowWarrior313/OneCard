@@ -10,8 +10,6 @@ export const MERCHANT_ACCEPTED_NETWORKS: Record<string, CardNetwork[]> = {
   // Costco in-store — Mastercard only
   costco: ["mastercard"],
   costco_wholesale: ["mastercard"],
-  // Western Canada chain — Visa / Mastercard only
-  save_on_foods: ["visa", "mastercard"],
 };
 
 export function isCardAcceptedAtMerchant(

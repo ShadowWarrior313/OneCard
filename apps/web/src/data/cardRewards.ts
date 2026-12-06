@@ -206,7 +206,7 @@ const WALLET_SEED_CARD_CONFIGS: CardRewardConfig[] = [
         earnRate: 5,
         cap: { maxSpend: 2500, period: "monthly" },
         excludedMerchantIds: [...AMEX_GROCERY_EXCLUSIONS],
-        note: "5× at eligible grocers; Loblaw banners, Costco, Walmart grocery excluded.",
+        note: "5× at stand-alone grocers, including Save-On-Foods. Loblaw banners, Costco, and Walmart grocery excluded.",
       },
       dining: {
         earnRate: 5,
