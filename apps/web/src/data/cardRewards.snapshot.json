@@ -984,8 +984,8 @@
     "network": "amex",
     "pointValueCAD": 0.01,
     "currency": "Scene+ points",
-    "ratesAsOf": "2026-01-15",
-    "sourceUrl": "https://www.scotiabank.com/ca/en/personal/credit-cards.html",
+    "ratesAsOf": "2026-12-07",
+    "sourceUrl": "https://www.scotiabank.com/ca/en/personal/credit-cards/american-express/gold-card.html",
     "verify": true,
     "rewards": [
       {
@@ -993,23 +993,77 @@
         "multiplier": 1
       },
       {
-        "category": "dining",
-        "multiplier": 5,
-        "capMonthly": 200
-      },
-      {
         "category": "groceries",
-        "multiplier": 3,
+        "multiplier": 6,
         "merchantIds": [
           "sobeys",
           "freshco",
           "iga",
-          "safeway"
-        ]
+          "safeway",
+          "foodland",
+          "thrifty_foods",
+          "voila"
+        ],
+        "capAnnual": 50000,
+        "sharedCapGroup": "scotia_gold_amex_accelerated"
+      },
+      {
+        "category": "groceries",
+        "multiplier": 5,
+        "capAnnual": 50000,
+        "sharedCapGroup": "scotia_gold_amex_accelerated"
+      },
+      {
+        "category": "dining",
+        "multiplier": 5,
+        "capAnnual": 50000,
+        "sharedCapGroup": "scotia_gold_amex_accelerated"
+      },
+      {
+        "category": "entertainment",
+        "multiplier": 5,
+        "merchantIds": [
+          "cineplex",
+          "ticketmaster",
+          "eventbrite",
+          "stubhub",
+          "seatgeek",
+          "live_nation"
+        ],
+        "capAnnual": 50000,
+        "sharedCapGroup": "scotia_gold_amex_accelerated"
       },
       {
         "category": "gas",
-        "multiplier": 3
+        "multiplier": 3,
+        "capAnnual": 50000,
+        "sharedCapGroup": "scotia_gold_amex_accelerated"
+      },
+      {
+        "category": "streaming",
+        "multiplier": 3,
+        "merchantIds": [
+          "netflix",
+          "spotify",
+          "disney_plus",
+          "crave",
+          "prime_video",
+          "apple_tv",
+          "hbo_max",
+          "hulu",
+          "paramount_plus",
+          "peacock",
+          "discovery_plus",
+          "crunchyroll",
+          "apple_music",
+          "tidal",
+          "deezer",
+          "audible",
+          "sirius_xm",
+          "youtube_premium"
+        ],
+        "capAnnual": 50000,
+        "sharedCapGroup": "scotia_gold_amex_accelerated"
       }
     ]
   },

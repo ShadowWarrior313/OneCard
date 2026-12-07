@@ -35,6 +35,7 @@ export const MERCHANT_BRAND_DEFS: MerchantBrandDef[] = [
   { id: "metro", name: "Metro", mcc: "5411", category: "groceries", group: "Groceries", logoDomain: "metro.ca" },
   { id: "costco", name: "Costco", mcc: "5300", category: "groceries", group: "Groceries", logoDomain: "costco.ca" },
   { id: "sobeys", name: "Sobeys", mcc: "5411", category: "groceries", group: "Groceries", logoDomain: "sobeys.com" },
+  { id: "voila", name: "Voilà", mcc: "5411", category: "groceries", group: "Groceries", logoDomain: "voila.ca" },
   { id: "walmart_grocery", name: "Walmart Grocery", shortName: "Walmart", mcc: "5411", category: "groceries", group: "Groceries", logoDomain: "walmart.ca" },
   { id: "no_frills", name: "No Frills", mcc: "5411", category: "groceries", group: "Groceries", logoDomain: "nofrills.ca" },
   { id: "superstore", name: "Real Canadian Superstore", shortName: "Superstore", mcc: "5411", category: "groceries", group: "Groceries", logoDomain: "realcanadiansuperstore.ca" },
