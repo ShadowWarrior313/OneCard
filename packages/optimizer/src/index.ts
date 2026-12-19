@@ -110,6 +110,8 @@ const DOMAIN_RULES: Array<{
   { match: "applebees", category: "dining", mcc: "5812", merchantId: "applebees", merchantName: "Applebee's" },
   { match: "chilis", category: "dining", mcc: "5812", merchantId: "chilis", merchantName: "Chili's" },
   { match: "outback", category: "dining", mcc: "5812", merchantId: "outback", merchantName: "Outback Steakhouse" },
+  { match: "shawarmapalace", category: "dining", mcc: "5812", merchantId: "shawarma_palace", merchantName: "Shawarma Palace" },
+  { match: "shawarma-palace", category: "dining", mcc: "5812", merchantId: "shawarma_palace", merchantName: "Shawarma Palace" },
   // Fine dining — still rewards as dining so card dining bonuses apply
   { match: "thekeg", category: "fine_dining", mcc: "5812", merchantId: "the_keg", merchantName: "The Keg" },
   { match: "cactusclub", category: "fine_dining", mcc: "5812", merchantId: "cactus_club", merchantName: "Cactus Club" },
@@ -222,6 +224,7 @@ const DOMAIN_RULES: Array<{
   { match: "stubhub", category: "entertainment", mcc: "7922", merchantId: "stubhub", merchantName: "StubHub" },
   { match: "seatgeek", category: "entertainment", mcc: "7922", merchantId: "seatgeek", merchantName: "SeatGeek" },
   { match: "livenation", category: "entertainment", mcc: "7922", merchantId: "live_nation", merchantName: "Live Nation" },
+  { match: "shawfest", category: "entertainment", mcc: "7922", merchantId: "shaw_festival", merchantName: "Shaw Festival" },
   { match: "store.steampowered", category: "entertainment", mcc: "5816", merchantId: "steam", merchantName: "Steam" },
   { match: "epicgames", category: "entertainment", mcc: "5816", merchantId: "epic_games", merchantName: "Epic Games" },
   { match: "store.playstation", category: "entertainment", mcc: "5816", merchantId: "playstation", merchantName: "PlayStation Store" },
@@ -397,9 +400,22 @@ function normalizeHost(hostname: string): string {
   return hostname.toLowerCase().replace(/^www\./, "");
 }
 
+function domainRuleMatches(host: string, match: string): boolean {
+  // "shaw" is a prefix of Shawarma Palace and Shaw Festival hosts.
+  // Those checkouts are dining and theatre tickets, not a Shaw bill.
+  if (match === "shaw" && (host.includes("shawarma") || host.includes("shawfest"))) {
+    return false;
+  }
+  // "united" is a prefix of unitedway.ca donation hosts, not United Airlines.
+  if (match === "united" && host.includes("unitedway")) {
+    return false;
+  }
+  return host.includes(match);
+}
+
 export function categoryForDomain(hostname: string): DomainCategory {
   const host = normalizeHost(hostname);
-  const rule = DOMAIN_RULES.find((entry) => host.includes(entry.match));
+  const rule = DOMAIN_RULES.find((entry) => domainRuleMatches(host, entry.match));
   return rule ?? DEFAULT_MERCHANT;
 }
 
