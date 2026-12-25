@@ -192,6 +192,9 @@ const DOMAIN_RULES: Array<{
   { match: "youtube.com/premium", category: "streaming", mcc: "5815", merchantId: "youtube_premium", merchantName: "YouTube Premium" },
 
   // ── Recurring Bills ──────────────────────────────────────────────────────
+  // Hosts that merely contain "bell" must win before the Bell Canada bill rule.
+  { match: "bellroy", category: "clothing", mcc: "5699", merchantId: "bellroy", merchantName: "Bellroy" },
+  { match: "bellwoods", category: "retail", mcc: "5921", merchantId: "bellwoods", merchantName: "Bellwoods Brewery" },
   { match: "rogers", category: "recurring_bills", mcc: "4814", merchantId: "rogers", merchantName: "Rogers" },
   { match: "bell", category: "recurring_bills", mcc: "4814", merchantId: "bell", merchantName: "Bell" },
   { match: "telus", category: "recurring_bills", mcc: "4814", merchantId: "telus", merchantName: "Telus" },
