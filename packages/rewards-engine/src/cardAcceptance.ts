@@ -12,6 +12,8 @@ export const MERCHANT_ACCEPTED_NETWORKS: Record<string, CardNetwork[]> = {
   costco_wholesale: ["mastercard"],
   // Western Canada chain — Visa / Mastercard only
   save_on_foods: ["visa", "mastercard"],
+  // T&T online shop — Visa / Mastercard only
+  t_and_t: ["visa", "mastercard"],
 };
 
 export function isCardAcceptedAtMerchant(
