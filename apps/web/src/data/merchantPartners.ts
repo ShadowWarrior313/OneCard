@@ -33,6 +33,7 @@ export const AMEX_GROCERY_EXCLUSIONS = [
   "costco_wholesale",
   "save_on_foods",
   "walmart_grocery",
+  "t_and_t",
 ] as const;
 
 /** Air Canada co-brand partner purchases */
