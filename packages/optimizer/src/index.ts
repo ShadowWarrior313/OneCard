@@ -70,6 +70,7 @@ const DOMAIN_RULES: Array<{
   { match: "fortinos", category: "groceries", mcc: "5411", merchantId: "fortinos", merchantName: "Fortinos" },
   { match: "thriftyfoods", category: "groceries", mcc: "5411", merchantId: "thrifty_foods", merchantName: "Thrifty Foods" },
   { match: "coopatlantic", category: "groceries", mcc: "5411", merchantId: "coop_atlantic", merchantName: "Co-op Atlantic" },
+  { match: "calgarycoop", category: "groceries", mcc: "5411", merchantId: "calgary_coop", merchantName: "Calgary Co-op" },
 
   // ── Dining ───────────────────────────────────────────────────────────────
   { match: "ubereats", category: "dining", mcc: "5812", merchantId: "uber_eats", merchantName: "Uber Eats" },
@@ -89,6 +90,7 @@ const DOMAIN_RULES: Array<{
   { match: "chickfila", category: "dining", mcc: "5814", merchantId: "chick_fil_a", merchantName: "Chick-fil-A" },
   { match: "dairyqueen", category: "dining", mcc: "5814", merchantId: "dairy_queen", merchantName: "Dairy Queen" },
   { match: "pizzapizza", category: "dining", mcc: "5812", merchantId: "pizza_pizza", merchantName: "Pizza Pizza" },
+  { match: "pizzanova", category: "dining", mcc: "5812", merchantId: "pizza_nova", merchantName: "Pizza Nova" },
   { match: "pizzahut", category: "dining", mcc: "5812", merchantId: "pizza_hut", merchantName: "Pizza Hut" },
   { match: "dominos", category: "dining", mcc: "5812", merchantId: "dominos", merchantName: "Domino's" },
   { match: "swisschalet", category: "dining", mcc: "5812", merchantId: "swiss_chalet", merchantName: "Swiss Chalet" },
