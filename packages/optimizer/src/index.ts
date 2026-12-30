@@ -88,6 +88,8 @@ const DOMAIN_RULES: Array<{
   { match: "popeyes", category: "dining", mcc: "5814", merchantId: "popeyes", merchantName: "Popeyes" },
   { match: "chickfila", category: "dining", mcc: "5814", merchantId: "chick_fil_a", merchantName: "Chick-fil-A" },
   { match: "dairyqueen", category: "dining", mcc: "5814", merchantId: "dairy_queen", merchantName: "Dairy Queen" },
+  { match: "fiveguys", category: "dining", mcc: "5814", merchantId: "five_guys", merchantName: "Five Guys" },
+  { match: "jollibee", category: "dining", mcc: "5814", merchantId: "jollibee", merchantName: "Jollibee" },
   { match: "pizzapizza", category: "dining", mcc: "5812", merchantId: "pizza_pizza", merchantName: "Pizza Pizza" },
   { match: "pizzahut", category: "dining", mcc: "5812", merchantId: "pizza_hut", merchantName: "Pizza Hut" },
   { match: "dominos", category: "dining", mcc: "5812", merchantId: "dominos", merchantName: "Domino's" },

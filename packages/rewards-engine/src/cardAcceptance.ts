@@ -12,6 +12,8 @@ export const MERCHANT_ACCEPTED_NETWORKS: Record<string, CardNetwork[]> = {
   costco_wholesale: ["mastercard"],
   // Western Canada chain — Visa / Mastercard only
   save_on_foods: ["visa", "mastercard"],
+  // Jollibee Canada checkout lists Visa, Mastercard, and Discover — not Amex
+  jollibee: ["visa", "mastercard", "discover"],
 };
 
 export function isCardAcceptedAtMerchant(
