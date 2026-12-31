@@ -101,6 +101,8 @@ const DOMAIN_RULES: Array<{
   { match: "earls", category: "dining", mcc: "5812", merchantId: "earls", merchantName: "Earls" },
   { match: "freshii", category: "dining", mcc: "5812", merchantId: "freshii", merchantName: "Freshii" },
   { match: "chipotle", category: "dining", mcc: "5812", merchantId: "chipotle", merchantName: "Chipotle" },
+  { match: "quesada", category: "dining", mcc: "5814", merchantId: "quesada", merchantName: "Quesada" },
+  { match: "edojapan", category: "dining", mcc: "5814", merchantId: "edo_japan", merchantName: "Edo Japan" },
   { match: "subway", category: "dining", mcc: "5814", merchantId: "subway", merchantName: "Subway" },
   { match: "secondcup", category: "dining", mcc: "5814", merchantId: "second_cup", merchantName: "Second Cup" },
   { match: "chatime", category: "dining", mcc: "5812", merchantId: "chatime", merchantName: "Chatime" },
