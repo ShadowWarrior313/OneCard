@@ -12,6 +12,8 @@ export const MERCHANT_ACCEPTED_NETWORKS: Record<string, CardNetwork[]> = {
   costco_wholesale: ["mastercard"],
   // Western Canada chain — Visa / Mastercard only
   save_on_foods: ["visa", "mastercard"],
+  // ENMAX bill pay — Visa / Mastercard only
+  enmax: ["visa", "mastercard"],
 };
 
 export function isCardAcceptedAtMerchant(

@@ -110,6 +110,7 @@ const DOMAIN_RULES: Array<{
   { match: "applebees", category: "dining", mcc: "5812", merchantId: "applebees", merchantName: "Applebee's" },
   { match: "chilis", category: "dining", mcc: "5812", merchantId: "chilis", merchantName: "Chili's" },
   { match: "outback", category: "dining", mcc: "5812", merchantId: "outback", merchantName: "Outback Steakhouse" },
+  { match: "wildwing", category: "dining", mcc: "5812", merchantId: "wild_wing", merchantName: "Wild Wing" },
   // Fine dining — still rewards as dining so card dining bonuses apply
   { match: "thekeg", category: "fine_dining", mcc: "5812", merchantId: "the_keg", merchantName: "The Keg" },
   { match: "cactusclub", category: "fine_dining", mcc: "5812", merchantId: "cactus_club", merchantName: "Cactus Club" },
@@ -178,6 +179,8 @@ const DOMAIN_RULES: Array<{
   { match: "primevideo", category: "streaming", mcc: "5815", merchantId: "prime_video", merchantName: "Prime Video" },
   { match: "tv.apple", category: "streaming", mcc: "5815", merchantId: "apple_tv", merchantName: "Apple TV+" },
   { match: "hbomax", category: "streaming", mcc: "5815", merchantId: "hbo_max", merchantName: "Max (HBO)" },
+  // enmax.com contains the substring max.com, so this bill host must win first.
+  { match: "enmax", category: "recurring_bills", mcc: "4900", merchantId: "enmax", merchantName: "ENMAX" },
   { match: "max.com", category: "streaming", mcc: "5815", merchantId: "hbo_max", merchantName: "Max (HBO)" },
   { match: "hulu", category: "streaming", mcc: "5815", merchantId: "hulu", merchantName: "Hulu" },
   { match: "paramountplus", category: "streaming", mcc: "5815", merchantId: "paramount_plus", merchantName: "Paramount+" },
